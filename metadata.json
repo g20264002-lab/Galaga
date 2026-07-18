@@ -1,0 +1,6 @@
+{
+  "name": "Classic Galaga",
+  "description": "A polished retro arcade Galaga game featuring high scores, advanced alien attack formations, and classic synth sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
